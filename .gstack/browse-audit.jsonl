@@ -1,0 +1,288 @@
+{"ts":"2026-07-07T22:49:54.508Z","cmd":"status","args":"","origin":"about:blank","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:49:57.989Z","cmd":"goto","args":"file:///Users/mehmet/rialo-quiz/index.html","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":28,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:49:59.420Z","cmd":"snapshot","args":"-i -a -o /tmp/quiz-welcome.png","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":180,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:14.244Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:14.375Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:14.438Z","cmd":"snapshot","args":"-c","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":4,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:19.967Z","cmd":"click","args":"@e6","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2083,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:21.025Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:21.068Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:21.113Z","cmd":"snapshot","args":"-c","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:28.535Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:28.578Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:28.626Z","cmd":"snapshot","args":"-i","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":6,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:34.370Z","cmd":"click","args":"@e3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":101,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:35.920Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:35.962Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:50:36.010Z","cmd":"snapshot","args":"-i","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":7,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:02.960Z","cmd":"goto","args":"file:///Users/mehmet/rialo-quiz/index.html","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":8,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:04.015Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:04.058Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:08.175Z","cmd":"click","args":"@e6","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"error","hasCookies":false,"mode":"launched","error":"Ref @e6 not found. Run 'snapshot' to get fresh refs."}
+{"ts":"2026-07-07T22:51:11.741Z","cmd":"snapshot","args":"-i","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":10,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:11.783Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:15.513Z","cmd":"snapshot","args":"-i","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:15.555Z","cmd":"click","args":"@e6","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"error","hasCookies":false,"mode":"launched","error":"Ref @e6 not found. Run 'snapshot' to get fresh refs."}
+{"ts":"2026-07-07T22:51:19.608Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:19.652Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:24.518Z","cmd":"snapshot","args":"-i","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:24.634Z","cmd":"click","args":"@e1","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":73,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:25.191Z","cmd":"snapshot","args":"-i","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:28.753Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:28.796Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:37.611Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":6,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:38.163Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:38.205Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:42.885Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:42.926Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:52.356Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:53.406Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:54.257Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:57.271Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:58.125Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:58.779Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:51:58.822Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:03.248Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:04.097Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:04.750Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:05.609Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:06.262Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:07.113Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:07.775Z","cmd":"press","args":"1","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:08.627Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:09.287Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:10.140Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:10.795Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:11.649Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:12.305Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:13.154Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:13.806Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:14.666Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":10,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:20.914Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:20.958Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:21.011Z","cmd":"snapshot","args":"-i","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":9,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:26.660Z","cmd":"click","args":"@e2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":86,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:27.230Z","cmd":"click","args":"@e3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":16,"status":"error","hasCookies":false,"mode":"launched","error":"click: Error: strict mode violation: getByRole('button', { name: 'Review question 1' }) resolved to 2 elements:\n    1) <div tabindex=\"0\" role=\"button\" aria-expanded=\"false\" class=\"review-item-header\" aria-label=\"Review question 1\">…</div> aka getByRole('button', { name: 'Review question 1', exact: t…"}
+{"ts":"2026-07-07T22:52:27.790Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:27.838Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:36.390Z","cmd":"js","args":"document.querySelectorAll('.confetti-container').length","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:36.434Z","cmd":"js","args":"document.querySelectorAll('.confetti-particle').length","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:36.478Z","cmd":"js","args":"document.getElementById('ringFill').className","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:44.600Z","cmd":"goto","args":"file:///Users/mehmet/rialo-quiz/index.html","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":5,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:45.664Z","cmd":"click","args":"@e1","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"error","hasCookies":false,"mode":"launched","error":"Ref @e1 not found. Run 'snapshot' to get fresh refs."}
+{"ts":"2026-07-07T22:52:49.716Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:50.568Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":4,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:51.222Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:52.072Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:52.722Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:53.572Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:54.225Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:55.077Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:55.728Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:56.575Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:57.228Z","cmd":"press","args":"1","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:58.080Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:58.731Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:52:59.580Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:00.239Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:01.093Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:01.742Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:02.595Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:03.246Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:04.102Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:05.759Z","cmd":"js","args":"document.querySelectorAll('.confetti-container').length","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:05.802Z","cmd":"js","args":"document.querySelectorAll('.confetti-particle').length","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:05.845Z","cmd":"js","args":"document.getElementById('ringFill') ? document.getElementById('ringFill').className : 'not found'","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:05.888Z","cmd":"js","args":"document.getElementById('scoreValue') ? document.getElementById('scoreValue').textContent : 'not found'","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:09.604Z","cmd":"goto","args":"file:///Users/mehmet/rialo-quiz/index.html","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":5,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:10.663Z","cmd":"snapshot","args":"-i","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":10,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:13.735Z","cmd":"click","args":"@e1","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":21,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:18.289Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:18.332Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:22.743Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:23.493Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:24.041Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:24.869Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:25.423Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:26.169Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:26.721Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:27.471Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:28.020Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:28.769Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:29.320Z","cmd":"press","args":"1","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:30.068Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:30.618Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:31.369Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:31.919Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:32.671Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:33.220Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:33.966Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:34.517Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:35.271Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:36.124Z","cmd":"js","args":"document.getElementById('scoreValue') ? document.getElementById('scoreValue').textContent : 'no-score'","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:36.168Z","cmd":"js","args":"document.querySelectorAll('.confetti-particle').length","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:36.210Z","cmd":"js","args":"document.getElementById('ringFill') ? document.getElementById('ringFill').className : 'no-ring'","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:41.130Z","cmd":"js","args":"document.getElementById('ringFill') ? document.getElementById('ringFill').classList.contains('ring-fill--animated') : 'false'","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:41.174Z","cmd":"js","args":"document.getElementById('scoreValue') ? document.getElementById('scoreValue').textContent + '/' + document.querySelector('.score-label').textContent : 'nope'","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:41.226Z","cmd":"snapshot","args":"-i","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":8,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:41.287Z","cmd":"click","args":"@e1","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":17,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:42.336Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:42.378Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:46.654Z","cmd":"viewport","args":"375x812","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:47.713Z","cmd":"goto","args":"file:///Users/mehmet/rialo-quiz/index.html","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":5,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:49.265Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:49.315Z","cmd":"snapshot","args":"-c","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":7,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:49.358Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:54.633Z","cmd":"click","args":"@e6","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":15,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:58.686Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:58.729Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:53:58.775Z","cmd":"press","args":"1","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:00.326Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:00.368Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:04.430Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:18.310Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:18.966Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:19.718Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:20.370Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:21.122Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:21.774Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:22.522Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:23.173Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:23.923Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:24.576Z","cmd":"press","args":"1","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:25.325Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:25.981Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:26.732Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:27.382Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:28.138Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:28.789Z","cmd":"press","args":"3","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:29.540Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:30.192Z","cmd":"press","args":"2","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:30.940Z","cmd":"press","args":"Enter","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:31.997Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:32.044Z","cmd":"press","args":"R","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:33.599Z","cmd":"text","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:33.641Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:33.690Z","cmd":"viewport","args":"768x1024","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":6,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:34.742Z","cmd":"snapshot","args":"-c","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:34.784Z","cmd":"console","args":"--errors","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:42.027Z","cmd":"viewport","args":"1280x800","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:54:42.072Z","cmd":"status","args":"","origin":"file:///Users/mehmet/rialo-quiz/index.html","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T22:55:32.387Z","cmd":"status","args":"","origin":"http://127.0.0.1:34567/welcome","durationMs":4,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-07-07T23:03:42.006Z","cmd":"status","args":"","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:03:44.563Z","cmd":"goto","args":"file:///Users/mehmet/rialo-quiz/index.html","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:03:47.629Z","cmd":"start","args":"","origin":"about:blank","durationMs":1,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:03:47.667Z","cmd":"goto","args":"file:///Users/mehmet/rialo-quiz/index.html --wait-until networkidle","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:03:50.295Z","cmd":"restart","args":"","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:03:52.354Z","cmd":"goto","args":"file:///Users/mehmet/rialo-quiz/index.html","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:03:55.223Z","cmd":"status","args":"","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:03:55.263Z","cmd":"load-html","args":"/Users/mehmet/rialo-quiz/index.html","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:03:58.780Z","cmd":"tab","args":"","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:03:59.874Z","cmd":"goto","args":"http://localhost:7890","origin":"about:blank","durationMs":2,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:04:31.837Z","cmd":"newtab","args":"","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:04:32.894Z","cmd":"goto","args":"http://localhost:7890","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:04:36.048Z","cmd":"stop","args":"","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:04:41.116Z","cmd":"tabs","args":"","origin":"about:blank","durationMs":0,"status":"error","hasCookies":false,"mode":"headed","error":"No active page. Use \"browse goto <url>\" first."}
+{"ts":"2026-07-07T23:04:48.284Z","cmd":"goto","args":"http://localhost:7890","origin":"about:blank","durationMs":20,"status":"error","hasCookies":false,"mode":"launched","error":"goto: net::ERR_CONNECTION_REFUSED at http://localhost:7890/\nCall log:\n\u001b[2m  - navigating to \"http://localhost:7890/\", waiting until \"domcontentloaded\"\u001b[22m\n"}
+{"ts":"2026-07-07T23:04:54.521Z","cmd":"goto","args":"http://localhost:7890/","origin":"http://localhost:7890/","durationMs":31,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:04:57.495Z","cmd":"console","args":"","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:04:57.542Z","cmd":"text","args":"","origin":"http://localhost:7890/","durationMs":4,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:01.275Z","cmd":"screenshot","args":"--viewport /tmp/rialo-welcome.png","origin":"http://localhost:7890/","durationMs":255,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:12.083Z","cmd":"snapshot","args":"-i","origin":"http://localhost:7890/","durationMs":29,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:15.194Z","cmd":"click","args":"@e1","origin":"http://localhost:7890/","durationMs":235,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:19.250Z","cmd":"text","args":"","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:19.293Z","cmd":"console","args":"","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:23.180Z","cmd":"press","args":"3","origin":"http://localhost:7890/","durationMs":14,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:25.236Z","cmd":"text","args":"","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:25.280Z","cmd":"console","args":"","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:28.445Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:30.500Z","cmd":"press","args":"2","origin":"http://localhost:7890/","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:32.551Z","cmd":"text","args":"","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:36.409Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:37.459Z","cmd":"press","args":"1","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:39.507Z","cmd":"text","args":"","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:39.552Z","cmd":"console","args":"","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:42.954Z","cmd":"press","args":"r","origin":"http://localhost:7890/","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:46.001Z","cmd":"text","args":"","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:05:46.045Z","cmd":"console","args":"--errors","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:00.919Z","cmd":"viewport","args":"375x812","origin":"http://localhost:7890/","durationMs":6,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:02.153Z","cmd":"screenshot","args":"/tmp/rialo-mobile.png","origin":"http://localhost:7890/","durationMs":179,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:02.197Z","cmd":"text","args":"","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:02.242Z","cmd":"console","args":"--errors","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:05.519Z","cmd":"viewport","args":"768x1024","origin":"http://localhost:7890/","durationMs":5,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:06.727Z","cmd":"screenshot","args":"/tmp/rialo-tablet.png","origin":"http://localhost:7890/","durationMs":157,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:06.778Z","cmd":"console","args":"--errors","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:11.700Z","cmd":"viewport","args":"1280x720","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:11.753Z","cmd":"reload","args":"","origin":"http://localhost:7890/","durationMs":10,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:14.815Z","cmd":"text","args":"","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:14.864Z","cmd":"console","args":"","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:20.041Z","cmd":"click","args":"@e1","origin":"http://localhost:7890/","durationMs":1,"status":"error","hasCookies":false,"mode":"launched","error":"Ref @e1 not found. Run 'snapshot' to get fresh refs."}
+{"ts":"2026-07-07T23:06:24.100Z","cmd":"press","args":"3","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:26.155Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":5,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:27.212Z","cmd":"press","args":"3","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:29.271Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:30.328Z","cmd":"press","args":"2","origin":"http://localhost:7890/","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:32.381Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:33.428Z","cmd":"press","args":"1","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:35.478Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:36.528Z","cmd":"press","args":"4","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:38.581Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:39.631Z","cmd":"press","args":"2","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:41.683Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:42.731Z","cmd":"press","args":"1","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:44.790Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:45.841Z","cmd":"press","args":"3","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:47.894Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:48.950Z","cmd":"press","args":"4","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:51.003Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:52.058Z","cmd":"press","args":"1","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:54.110Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:56.165Z","cmd":"text","args":"","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:56.208Z","cmd":"console","args":"--errors","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:06:56.252Z","cmd":"network","args":"","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:07:03.657Z","cmd":"press","args":"3","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:07:05.709Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:07:06.766Z","cmd":"press","args":"1","origin":"http://localhost:7890/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:07:08.827Z","cmd":"press","args":"Enter","origin":"http://localhost:7890/","durationMs":6,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:07:11.887Z","cmd":"text","args":"","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:07:11.932Z","cmd":"console","args":"--errors","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:07:16.643Z","cmd":"press","args":"r","origin":"http://localhost:7890/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:07:20.696Z","cmd":"text","args":"","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:07:20.738Z","cmd":"console","args":"--errors","origin":"http://localhost:7890/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:12:52.450Z","cmd":"goto","args":"http://localhost:7891/","origin":"http://localhost:7891/","durationMs":15,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:12:54.509Z","cmd":"text","args":"","origin":"http://localhost:7891/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:12:57.660Z","cmd":"snapshot","args":"-i","origin":"http://localhost:7891/","durationMs":13,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:01.457Z","cmd":"click","args":"@e1","origin":"http://localhost:7891/","durationMs":35,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:05.521Z","cmd":"press","args":"3","origin":"http://localhost:7891/","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:07.072Z","cmd":"press","args":"Enter","origin":"http://localhost:7891/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:08.129Z","cmd":"press","args":"3","origin":"http://localhost:7891/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:09.682Z","cmd":"press","args":"Enter","origin":"http://localhost:7891/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:10.731Z","cmd":"press","args":"2","origin":"http://localhost:7891/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:12.282Z","cmd":"press","args":"Enter","origin":"http://localhost:7891/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:13.332Z","cmd":"press","args":"1","origin":"http://localhost:7891/","durationMs":3,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:14.883Z","cmd":"press","args":"Enter","origin":"http://localhost:7891/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:15.944Z","cmd":"press","args":"4","origin":"http://localhost:7891/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:17.491Z","cmd":"press","args":"Enter","origin":"http://localhost:7891/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:18.547Z","cmd":"press","args":"2","origin":"http://localhost:7891/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:20.099Z","cmd":"press","args":"Enter","origin":"http://localhost:7891/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:21.158Z","cmd":"press","args":"1","origin":"http://localhost:7891/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:22.716Z","cmd":"press","args":"Enter","origin":"http://localhost:7891/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:23.763Z","cmd":"press","args":"3","origin":"http://localhost:7891/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:25.314Z","cmd":"press","args":"Enter","origin":"http://localhost:7891/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:26.364Z","cmd":"press","args":"4","origin":"http://localhost:7891/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:27.919Z","cmd":"press","args":"Enter","origin":"http://localhost:7891/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:28.976Z","cmd":"press","args":"1","origin":"http://localhost:7891/","durationMs":2,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:30.532Z","cmd":"press","args":"Enter","origin":"http://localhost:7891/","durationMs":5,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:34.586Z","cmd":"text","args":"","origin":"http://localhost:7891/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:34.629Z","cmd":"console","args":"--errors","origin":"http://localhost:7891/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:38.063Z","cmd":"snapshot","args":"-i","origin":"http://localhost:7891/","durationMs":11,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:41.952Z","cmd":"click","args":"@e2","origin":"http://localhost:7891/","durationMs":76,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:44.008Z","cmd":"console","args":"","origin":"http://localhost:7891/","durationMs":0,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:53.897Z","cmd":"js","args":"typeof onShare","origin":"http://localhost:7891/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:53.949Z","cmd":"js","args":"\n  (function() {\n    const canvas = document.createElement('canvas');\n    canvas.width = 1080;\n    canvas.height = 1350;\n    const ctx = canvas.getContext('2d');\n    ctx.fillStyle = '#07070c';\n    ctx…","origin":"http://localhost:7891/","durationMs":10,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:13:59.240Z","cmd":"press","args":"r","origin":"http://localhost:7891/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:14:02.297Z","cmd":"text","args":"","origin":"http://localhost:7891/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:14:02.339Z","cmd":"console","args":"--errors","origin":"http://localhost:7891/","durationMs":1,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:14:02.390Z","cmd":"js","args":"\n  (function() {\n    const canvas = document.createElement('canvas');\n    canvas.width = 1080;\n    canvas.height = 1350;\n    const ctx = canvas.getContext('2d');\n    ctx.fillStyle = '#07070c';\n    ctx…","origin":"http://localhost:7891/","durationMs":10,"status":"ok","hasCookies":false,"mode":"launched"}
+{"ts":"2026-07-07T23:15:06.549Z","cmd":"status","args":"","origin":"http://127.0.0.1:34567/welcome","durationMs":6,"status":"ok","hasCookies":false,"mode":"headed"}
+{"ts":"2026-07-07T23:15:09.998Z","cmd":"newtab","args":"http://localhost:7892/","origin":"http://localhost:7892/","durationMs":113,"status":"ok","hasCookies":false,"mode":"headed"}
